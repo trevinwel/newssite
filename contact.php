@@ -118,7 +118,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <span class="ico">📍</span>
         <div>
           <strong>Address</strong>
-          <span>NSBM Green University<br>Pitipana, Homagama<br>Sri Lanka</span>
+          <span>Wattala<br>Colombo<br>Sri Lanka</span>
         </div>
       </div>
       <div class="info-item">
@@ -132,7 +132,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <span class="ico">📞</span>
         <div>
           <strong>Phone</strong>
-          <span>+94 11 544 5000</span>
+          <span>+94 67 690 8070</span>
         </div>
       </div>
       <div class="info-item">
@@ -195,7 +195,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <footer class="site-footer">
   <div class="container">
     <div class="footer-bottom">
-      &copy; <?= date('Y') ?> DailyDispatch &mdash; NSBM Green University &mdash;
+      &copy; <?= date('Y') ?> DailyDispatch &middot;
       <a href="/newssite/">Home</a> &middot;
       <a href="/newssite/about.php">About</a> &middot;
       <a href="/newssite/contact.php">Contact</a>

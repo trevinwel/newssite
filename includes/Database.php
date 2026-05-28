@@ -61,10 +61,3 @@ final class Database
 
 
 }
-echo "<br>Testing DB connection...<br>";
-try {
-    $db = Database::getInstance();
-    echo "DB connected successfully!";
-} catch (Exception $e) {
-    echo "DB Error: " . $e->getMessage();
-}

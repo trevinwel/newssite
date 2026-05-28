@@ -82,7 +82,7 @@ $categories    = $articleModel->getCategories();
 
 <div class="inner-page-hero">
   <h1>About The Daily Dispatch</h1>
-  <p>Sri Lanka's student-built news platform — production-grade engineering, real security.</p>
+  <p>student-built news platform.</p>
 </div>
 
 <div class="inner-page-content">
@@ -107,7 +107,7 @@ $categories    = $articleModel->getCategories();
         <h2>Our Mission</h2>
         <p>The Daily Dispatch was built to demonstrate what a modern, secure, fully-featured news platform looks like when built from scratch — no frameworks, just clean PHP 8.2 OOP, MySQL, Vanilla JavaScript, and CSS3.</p>
         <p>Every feature, from the admin panel to the real-time notification center, was designed with security as the top priority: SQL injection protection, XSS prevention, CSRF tokens, and hardened file upload validation on every layer.</p>
-        <p>This is a group assignment project for the Web Application Development module at NSBM Green University, Sri Lanka.</p>
+        
       </div>
 
       <div class="prose-box" style="margin-bottom:16px;">
@@ -138,7 +138,7 @@ $categories    = $articleModel->getCategories();
 
       <div class="prose-box">
         <h2>Technology Stack</h2>
-        <p>Built entirely without frameworks to demonstrate deep knowledge of core web technologies.</p>
+        
         <div class="tech-tags">
           <span class="tech-tag">PHP 8.2 OOP</span>
           <span class="tech-tag">MySQL 8.0</span>
@@ -158,7 +158,7 @@ $categories    = $articleModel->getCategories();
     <div>
       <div class="prose-box">
         <h2>The Team</h2>
-        <p style="margin-bottom:1rem;">Built by students of the Web Application Development module at NSBM Green University.</p>
+        <p style="margin-bottom:1rem;"></p>
         <div class="team-grid">
           <div class="team-card">
             <div class="team-avatar">T</div>
@@ -166,23 +166,21 @@ $categories    = $articleModel->getCategories();
             <span>Team Lead</span>
           </div>
           <div class="team-card">
-            <div class="team-avatar">?</div>
-            <h4>Member 2</h4>
+            <div class="team-avatar">T</div>
+            <h4>Trevin</h4>
             <span>Frontend</span>
           </div>
           <div class="team-card">
-            <div class="team-avatar">?</div>
-            <h4>Member 3</h4>
+            <div class="team-avatar">T</div>
+            <h4>Trevin</h4>
             <span>Backend</span>
           </div>
           <div class="team-card">
-            <div class="team-avatar">?</div>
-            <h4>Member 4</h4>
+            <div class="team-avatar">T</div>
+            <h4>Trevin</h4>
             <span>Testing</span>
           </div>
-        </div>
-        <p style="margin-top:1.25rem;font-size:.8rem;color:var(--muted);">
-          Module Leader: S. Naji &mdash; <a href="mailto:naji@nsbm.ac.lk" style="color:var(--red);">naji@nsbm.ac.lk</a>
+        </div>         
         </p>
       </div>
     </div>
@@ -192,7 +190,7 @@ $categories    = $articleModel->getCategories();
 <footer class="site-footer">
   <div class="container">
     <div class="footer-bottom">
-      &copy; <?= date('Y') ?> DailyDispatch &mdash; NSBM Green University &mdash;
+      &copy; <?= date('Y') ?> DailyDispatch &mdash;  &mdash;
       <a href="/newssite/">Home</a> &middot;
       <a href="/newssite/about.php">About</a> &middot;
       <a href="/newssite/contact.php">Contact</a>

@@ -237,7 +237,7 @@ $today    = date('l, F j, Y');
     <div class="footer-top">
       <div>
         <div class="footer-logo">Daily<span>Dispatch</span></div>
-        <p>A production-grade news platform built with PHP 8.2, MySQL, and Vanilla JS for the NSBM Web Application Development module.</p>
+        <p>A news platform built with PHP 8.2, MySQL, and Vanilla JS for the NSBM Web Application Development module.</p>
       </div>
       <div class="footer-col">
         <h4>Sections</h4>
@@ -267,7 +267,7 @@ $today    = date('l, F j, Y');
       </div>
     </div>
     <div class="footer-bottom">
-      &copy; <?= date('Y') ?> DailyDispatch &mdash; Built with PHP 8.2, MySQL, Vanilla JS &mdash; NSBM Green University
+      &copy; <?= date('Y') ?> DailyDispatch &mdash; Built with PHP 8.2, MySQL, Vanilla JS 
     </div>
   </div>
 </footer>
